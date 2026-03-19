@@ -245,7 +245,7 @@ def calculate_total(price,tax_rate=0.8,discount=10):
     # calculation here
     tax = price * tax_rate
     final_price = price + tax - discount
-
+5
     # printing the answer here
     print(f"Total price: ${final_price:.2f}")
 
